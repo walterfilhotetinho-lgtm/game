@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: 313079d969f3ecb459d5f6080fc81bf5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: City_Builder_16x16_38
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 688
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a1d5769100b6d14ead41ead0dcbd9fc
+      internalID: 25849079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_39
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5225ac3081009c4ea3673bb13d0a07d
+      internalID: -1811376984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_40
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 704
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f9155ea160f8164ca627f218349901d
+      internalID: 829081759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_41
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c3afa92f44c964b8ec098c780c2d9c
+      internalID: -1623988999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_43
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 704
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a2bf36ecac6ebc4dbd8b3c2dffd5adc
+      internalID: -1078363718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_44
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 704
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faea641637d98144885c629826480dd3
+      internalID: 1056242970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_61
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 672
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5809cbcc4c274ba419b70b4a74998ee4
+      internalID: 83207895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_62
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 672
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22cfa06ba74b26e4cad2143897f46350
+      internalID: 1024837637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_63
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 672
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 217a9c1261f672141b43eb8343ece351
+      internalID: 1568152301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_65
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 656
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae312734dd6fb340a42f0f1b0dd40e1
+      internalID: -977994241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_80
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 640
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f75f48fa7e8cb40849a845f50610e5
+      internalID: -1263364178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_81
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a0d4abeeed04f341ac9e6e0165377c0
+      internalID: 1819511818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_82
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 640
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9c425529959bb543bcd31c504d0d391
+      internalID: -1308040038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_83
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8135feb4687429c43ae1272084dcfeea
+      internalID: -709645431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_86
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 656
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef78d24b1d6fe1243aaa5d4a3335c827
+      internalID: -279172101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_102
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f0d23dad17459448770bee6ba85144
+      internalID: -1740320716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_104
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62012cdaa1325db409f5b10ff0d92147
+      internalID: 1513297771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_107
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfd207e2bb58d45419c22a2e69c5506a
+      internalID: -565945660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_108
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637e712a91af2194188dcc15f012787a
+      internalID: 319603261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_109
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83d336805e9d6a345ac378a277cc6dc3
+      internalID: -680840837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_110
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223133280a459d9449c6a898b124c193
+      internalID: 396000277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_111
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d7b2c35d9a330948989b772f8aad3b5
+      internalID: -1430229727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_127
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20848e45e610ead46aebed5a0a6aa679
+      internalID: -603360262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_131
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3469daf0c4c7fd40af68468256e624a
+      internalID: -1663672923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_132
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7f3393c8c72fe4aadfcde3a382daae
+      internalID: 88056858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_133
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c7eafed1dd6c24798bbbaadce8e6a6
+      internalID: -1286331868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_134
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f8a4865d92796e43bb7d44c3bf544a6
+      internalID: -1204174908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_135
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 592
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a27b182e2b50c45ac6f0563ae862d5
+      internalID: -1137573857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_205
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 480
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f141a190e39474a954d95da50a426c
+      internalID: -596174023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_0
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 608
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b453e4f3088cab04bb948aae065921b7
+      internalID: 1601484622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City_Builder_16x16_1
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 608
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a5f3d302ea381347a5b2213f466274d
+      internalID: -623820479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      City_Builder_16x16_273: -1118251969
+      City_Builder_16x16_131: -1663672923
+      City_Builder_16x16_204: 2107640171
+      City_Builder_16x16_317: 873831509
+      City_Builder_16x16_319: -126819348
+      City_Builder_16x16_105: 1264728869
+      City_Builder_16x16_157: -1153200097
+      City_Builder_16x16_171: 1767275740
+      City_Builder_16x16_338: 180671956
+      City_Builder_16x16_311: -511567873
+      City_Builder_16x16_322: -1247106566
+      City_Builder_16x16_299: -226778979
+      City_Builder_16x16_305: 551983927
+      City_Builder_16x16_296: -246135798
+      City_Builder_16x16_136: 1082910781
+      City_Builder_16x16_30: 1353164090
+      City_Builder_16x16_85: 826457941
+      City_Builder_16x16_320: 1728346184
+      City_Builder_16x16_178: -2080328245
+      City_Builder_16x16_202: 1747840296
+      City_Builder_16x16_173: -1533010220
+      City_Builder_16x16_243: -673166346
+      City_Builder_16x16_146: -288444633
+      City_Builder_16x16_124: -1531862266
+      City_Builder_16x16_135: -1137573857
+      City_Builder_16x16_263: 866523625
+      City_Builder_16x16_289: 410336521
+      City_Builder_16x16_72: 1788704910
+      City_Builder_16x16_351: -970194928
+      City_Builder_16x16_155: 1272747876
+      City_Builder_16x16_175: 180990933
+      City_Builder_16x16_102: -1740320716
+      City_Builder_16x16_174: -1299859010
+      City_Builder_16x16_160: -649141629
+      City_Builder_16x16_269: 457994465
+      City_Builder_16x16_401: -1381729109
+      City_Builder_16x16_145: 1965450258
+      City_Builder_16x16_230: 300570283
+      City_Builder_16x16_252: -257232574
+      City_Builder_16x16_334: 2141280452
+      City_Builder_16x16_77: -903287067
+      City_Builder_16x16_284: 1392765286
+      City_Builder_16x16_73: 874482050
+      City_Builder_16x16_318: 2042676895
+      City_Builder_16x16_177: 1340289287
+      City_Builder_16x16_68: 997884695
+      City_Builder_16x16_367: -1745765538
+      City_Builder_16x16_168: -158444278
+      City_Builder_16x16_200: 154591895
+      City_Builder_16x16_151: -1549229577
+      City_Builder_16x16_97: 482159541
+      City_Builder_16x16_368: -101197080
+      City_Builder_16x16_343: 631496867
+      City_Builder_16x16_362: -2135827169
+      City_Builder_16x16_58: -1210045196
+      City_Builder_16x16_25: -507976015
+      City_Builder_16x16_14: -608536297
+      City_Builder_16x16_194: 61008353
+      City_Builder_16x16_93: 728098692
+      City_Builder_16x16_256: -1934652185
+      City_Builder_16x16_358: 1645693978
+      City_Builder_16x16_40: 829081759
+      City_Builder_16x16_116: 1057897986
+      City_Builder_16x16_195: 2089368259
+      City_Builder_16x16_26: 1582333460
+      City_Builder_16x16_53: 865123391
+      City_Builder_16x16_314: 1691309131
+      City_Builder_16x16_115: -1876505730
+      City_Builder_16x16_100: -1511641615
+      City_Builder_16x16_262: -28259477
+      City_Builder_16x16_315: 1002223360
+      City_Builder_16x16_324: 1090416725
+      City_Builder_16x16_70: 853531448
+      City_Builder_16x16_382: 1442651106
+      City_Builder_16x16_407: -921521988
+      City_Builder_16x16_159: 1424193373
+      City_Builder_16x16_399: -897905373
+      City_Builder_16x16_183: -1370946642
+      City_Builder_16x16_356: 995636506
+      City_Builder_16x16_294: -1333255476
+      City_Builder_16x16_276: -869605437
+      City_Builder_16x16_257: 321153809
+      City_Builder_16x16_94: -920054819
+      City_Builder_16x16_130: -102450841
+      City_Builder_16x16_277: 472068477
+      City_Builder_16x16_180: 230385331
+      City_Builder_16x16_197: -276749785
+      City_Builder_16x16_346: 209805112
+      City_Builder_16x16_201: -543945812
+      City_Builder_16x16_332: -1931549345
+      City_Builder_16x16_271: -454090768
+      City_Builder_16x16_223: 1860713243
+      City_Builder_16x16_207: -807231288
+      City_Builder_16x16_388: 1106172315
+      City_Builder_16x16_109: -680840837
+      City_Builder_16x16_75: -341180054
+      City_Builder_16x16_264: 1185192928
+      City_Builder_16x16_222: 1843604130
+      City_Builder_16x16_219: -664745672
+      City_Builder_16x16_384: -1998935263
+      City_Builder_16x16_123: 383253354
+      City_Builder_16x16_129: 1161881565
+      City_Builder_16x16_287: -277900889
+      City_Builder_16x16_402: 958135926
+      City_Builder_16x16_205: -596174023
+      City_Builder_16x16_191: 1195429692
+      City_Builder_16x16_392: 881917403
+      City_Builder_16x16_236: 36572765
+      City_Builder_16x16_393: 1084371691
+      City_Builder_16x16_106: -481935301
+      City_Builder_16x16_227: 270332163
+      City_Builder_16x16_95: -1502940968
+      City_Builder_16x16_229: -135207241
+      City_Builder_16x16_359: -928923654
+      City_Builder_16x16_163: 1416871631
+      City_Builder_16x16_370: -1195514308
+      City_Builder_16x16_364: 1523465662
+      City_Builder_16x16_224: -810918738
+      City_Builder_16x16_187: -1988037592
+      City_Builder_16x16_181: 154500105
+      City_Builder_16x16_216: 1602872233
+      City_Builder_16x16_158: -555487190
+      City_Builder_16x16_275: -1990975893
+      City_Builder_16x16_148: -1278621375
+      City_Builder_16x16_63: 1568152301
+      City_Builder_16x16_226: 995656902
+      City_Builder_16x16_149: 1688797137
+      City_Builder_16x16_110: 396000277
+      City_Builder_16x16_62: 1024837637
+      City_Builder_16x16_29: -1600290677
+      City_Builder_16x16_140: 1048971923
+      City_Builder_16x16_228: -1474604737
+      City_Builder_16x16_348: -919037099
+      City_Builder_16x16_84: 469511137
+      City_Builder_16x16_245: 1108882319
+      City_Builder_16x16_254: -419885710
+      City_Builder_16x16_133: -1286331868
+      City_Builder_16x16_375: 1328010080
+      City_Builder_16x16_408: 91832963
+      City_Builder_16x16_310: 1555601409
+      City_Builder_16x16_395: -1500436275
+      City_Builder_16x16_188: -1026647236
+      City_Builder_16x16_259: 116702711
+      City_Builder_16x16_335: -905133176
+      City_Builder_16x16_65: -977994241
+      City_Builder_16x16_12: 1687025939
+      City_Builder_16x16_333: 1040826757
+      City_Builder_16x16_206: -2133500087
+      City_Builder_16x16_11: -1780343299
+      City_Builder_16x16_74: -806681332
+      City_Builder_16x16_98: 744685408
+      City_Builder_16x16_307: -399570694
+      City_Builder_16x16_327: 754620621
+      City_Builder_16x16_249: 1305134219
+      City_Builder_16x16_251: -1255728142
+      City_Builder_16x16_4: 252640368
+      City_Builder_16x16_164: 2041309007
+      City_Builder_16x16_239: 18904541
+      City_Builder_16x16_403: 128025969
+      City_Builder_16x16_88: -934691311
+      City_Builder_16x16_42: 997156636
+      City_Builder_16x16_142: -1271161591
+      City_Builder_16x16_128: 2049713574
+      City_Builder_16x16_285: -2095852407
+      City_Builder_16x16_340: -2279409
+      City_Builder_16x16_303: 569341676
+      City_Builder_16x16_361: 179978489
+      City_Builder_16x16_192: 1080140320
+      City_Builder_16x16_153: -2013217169
+      City_Builder_16x16_354: 292748840
+      City_Builder_16x16_291: 1252567298
+      City_Builder_16x16_150: 1607399814
+      City_Builder_16x16_300: 1975963831
+      City_Builder_16x16_80: -1263364178
+      City_Builder_16x16_112: 302248552
+      City_Builder_16x16_349: -803557512
+      City_Builder_16x16_15: -869244700
+      City_Builder_16x16_220: -1009034028
+      City_Builder_16x16_10: 1059212789
+      City_Builder_16x16_336: 775325322
+      City_Builder_16x16_113: -2003040643
+      City_Builder_16x16_265: 1168682455
+      City_Builder_16x16_231: -230757407
+      City_Builder_16x16_281: -979533468
+      City_Builder_16x16_49: 931200658
+      City_Builder_16x16_290: 801252047
+      City_Builder_16x16_381: 1557524587
+      City_Builder_16x16_170: -1164508412
+      City_Builder_16x16_363: -1165605695
+      City_Builder_16x16_385: 513861577
+      City_Builder_16x16_214: 1571780283
+      City_Builder_16x16_57: -1910997043
+      City_Builder_16x16_353: -1320769007
+      City_Builder_16x16_400: 691592893
+      City_Builder_16x16_24: -120164406
+      City_Builder_16x16_50: -379309932
+      City_Builder_16x16_308: 2131087420
+      City_Builder_16x16_411: 1445559273
+      City_Builder_16x16_60: 944544915
+      City_Builder_16x16_66: -1075944042
+      City_Builder_16x16_193: -647300222
+      City_Builder_16x16_237: -304196312
+      City_Builder_16x16_272: -1940300515
+      City_Builder_16x16_19: 1776011621
+      City_Builder_16x16_92: -920529245
+      City_Builder_16x16_240: -1386449212
+      City_Builder_16x16_86: -279172101
+      City_Builder_16x16_286: -599780267
+      City_Builder_16x16_32: -2109390376
+      City_Builder_16x16_90: 1967194293
+      City_Builder_16x16_107: -565945660
+      City_Builder_16x16_141: -2012565239
+      City_Builder_16x16_373: -1598818656
+      City_Builder_16x16_278: 1602478941
+      City_Builder_16x16_250: 1685579611
+      City_Builder_16x16_198: -466710834
+      City_Builder_16x16_5: 1018645352
+      City_Builder_16x16_341: -316113060
+      City_Builder_16x16_232: -441018762
+      City_Builder_16x16_79: 942956359
+      City_Builder_16x16_253: 1772698864
+      City_Builder_16x16_44: 1056242970
+      City_Builder_16x16_46: 1085335825
+      City_Builder_16x16_321: 598909179
+      City_Builder_16x16_83: -709645431
+      City_Builder_16x16_47: 1189821642
+      City_Builder_16x16_118: -47782973
+      City_Builder_16x16_196: 290612319
+      City_Builder_16x16_139: 663017826
+      City_Builder_16x16_111: -1430229727
+      City_Builder_16x16_122: 1939594409
+      City_Builder_16x16_365: -1754417268
+      City_Builder_16x16_61: 83207895
+      City_Builder_16x16_410: 1699665171
+      City_Builder_16x16_156: 319213734
+      City_Builder_16x16_218: -971628049
+      City_Builder_16x16_108: 319603261
+      City_Builder_16x16_28: -512535780
+      City_Builder_16x16_51: -114102169
+      City_Builder_16x16_270: -93063682
+      City_Builder_16x16_45: -1862027482
+      City_Builder_16x16_292: -1817407010
+      City_Builder_16x16_247: -1804507731
+      City_Builder_16x16_241: 2039442116
+      City_Builder_16x16_9: 1567258712
+      City_Builder_16x16_234: -1127473208
+      City_Builder_16x16_258: -1451429493
+      City_Builder_16x16_76: 555721470
+      City_Builder_16x16_99: 242058375
+      City_Builder_16x16_316: -58268919
+      City_Builder_16x16_350: 924594317
+      City_Builder_16x16_35: -1885895993
+      City_Builder_16x16_309: -432229063
+      City_Builder_16x16_119: -2104366098
+      City_Builder_16x16_387: 173613910
+      City_Builder_16x16_213: -821827705
+      City_Builder_16x16_189: -66162611
+      City_Builder_16x16_326: -1553319866
+      City_Builder_16x16_396: -54743436
+      City_Builder_16x16_182: -2040542202
+      City_Builder_16x16_169: -1022190751
+      City_Builder_16x16_282: -438518056
+      City_Builder_16x16_103: 584612609
+      City_Builder_16x16_161: -1647589671
+      City_Builder_16x16_7: -246434310
+      City_Builder_16x16_344: 1741096980
+      City_Builder_16x16_342: -816343348
+      City_Builder_16x16_366: 961299665
+      City_Builder_16x16_372: -1699725433
+      City_Builder_16x16_89: 1007561747
+      City_Builder_16x16_329: 615836552
+      City_Builder_16x16_36: -1060769826
+      City_Builder_16x16_179: 219291458
+      City_Builder_16x16_215: 272337424
+      City_Builder_16x16_3: -1117779668
+      City_Builder_16x16_355: 1619643966
+      City_Builder_16x16_248: 661228891
+      City_Builder_16x16_378: -4171223
+      City_Builder_16x16_266: 305415883
+      City_Builder_16x16_134: -1204174908
+      City_Builder_16x16_18: 456709976
+      City_Builder_16x16_64: 645181911
+      City_Builder_16x16_16: -1492879036
+      City_Builder_16x16_398: -293168849
+      City_Builder_16x16_23: -557865633
+      City_Builder_16x16_121: 2081904195
+      City_Builder_16x16_54: 23153008
+      City_Builder_16x16_172: 1819500570
+      City_Builder_16x16_203: -1908690253
+      City_Builder_16x16_162: 1679338166
+      City_Builder_16x16_117: -2016645071
+      City_Builder_16x16_101: 1525305372
+      City_Builder_16x16_383: 449698997
+      City_Builder_16x16_38: 25849079
+      City_Builder_16x16_394: -591415248
+      City_Builder_16x16_283: -231468507
+      City_Builder_16x16_87: -1079889016
+      City_Builder_16x16_82: -1308040038
+      City_Builder_16x16_295: -946970094
+      City_Builder_16x16_298: 715900231
+      City_Builder_16x16_347: -1184073060
+      City_Builder_16x16_337: 1372672923
+      City_Builder_16x16_297: -201047324
+      City_Builder_16x16_125: -1100212613
+      City_Builder_16x16_52: 1542463078
+      City_Builder_16x16_2: -1857666454
+      City_Builder_16x16_190: 1125232967
+      City_Builder_16x16_325: -1591250866
+      City_Builder_16x16_386: -295466126
+      City_Builder_16x16_48: -1820400305
+      City_Builder_16x16_244: -1552180307
+      City_Builder_16x16_120: 318637026
+      City_Builder_16x16_369: -770294218
+      City_Builder_16x16_176: -720338948
+      City_Builder_16x16_380: -46640453
+      City_Builder_16x16_345: 1796034220
+      City_Builder_16x16_21: 599471997
+      City_Builder_16x16_56: 1528292860
+      City_Builder_16x16_377: -1620835203
+      City_Builder_16x16_404: -264169141
+      City_Builder_16x16_22: 408131284
+      City_Builder_16x16_37: -281435703
+      City_Builder_16x16_238: -1274718624
+      City_Builder_16x16_313: 627179952
+      City_Builder_16x16_78: -1304979053
+      City_Builder_16x16_274: 1483865715
+      City_Builder_16x16_360: -458809750
+      City_Builder_16x16_127: -603360262
+      City_Builder_16x16_81: 1819511818
+      City_Builder_16x16_260: 571556430
+      City_Builder_16x16_390: 1538148407
+      City_Builder_16x16_34: -965765951
+      City_Builder_16x16_20: 1604102848
+      City_Builder_16x16_391: 1186271732
+      City_Builder_16x16_143: 348619577
+      City_Builder_16x16_43: -1078363718
+      City_Builder_16x16_397: -1925380009
+      City_Builder_16x16_210: -1478877455
+      City_Builder_16x16_212: -248316402
+      City_Builder_16x16_301: -852903287
+      City_Builder_16x16_17: -1424875516
+      City_Builder_16x16_339: -200478408
+      City_Builder_16x16_374: -1787557145
+      City_Builder_16x16_306: -608816941
+      City_Builder_16x16_13: -1114642790
+      City_Builder_16x16_67: 374404832
+      City_Builder_16x16_132: 88056858
+      City_Builder_16x16_185: -108173989
+      City_Builder_16x16_280: -1843814270
+      City_Builder_16x16_409: -489419407
+      City_Builder_16x16_208: -1036818927
+      City_Builder_16x16_288: -1864281854
+      City_Builder_16x16_59: -573383521
+      City_Builder_16x16_152: -639793763
+      City_Builder_16x16_1: -623820479
+      City_Builder_16x16_31: -62373052
+      City_Builder_16x16_389: 1720960754
+      City_Builder_16x16_246: -415872025
+      City_Builder_16x16_328: 1294202314
+      City_Builder_16x16_217: -958274753
+      City_Builder_16x16_39: -1811376984
+      City_Builder_16x16_27: 1488146122
+      City_Builder_16x16_371: -1711298568
+      City_Builder_16x16_323: -87070910
+      City_Builder_16x16_41: -1623988999
+      City_Builder_16x16_165: -2021644929
+      City_Builder_16x16_268: -2084954327
+      City_Builder_16x16_267: 1963838198
+      City_Builder_16x16_221: -243355534
+      City_Builder_16x16_69: 682302053
+      City_Builder_16x16_352: 1618130475
+      City_Builder_16x16_147: 1591247949
+      City_Builder_16x16_242: -1600212786
+      City_Builder_16x16_137: 462940315
+      City_Builder_16x16_233: 768569565
+      City_Builder_16x16_376: -911176613
+      City_Builder_16x16_302: -1145251782
+      City_Builder_16x16_406: -1328522601
+      City_Builder_16x16_186: -875977012
+      City_Builder_16x16_138: -1130691322
+      City_Builder_16x16_184: 256616366
+      City_Builder_16x16_279: -1311708535
+      City_Builder_16x16_0: 1601484622
+      City_Builder_16x16_330: 47924534
+      City_Builder_16x16_71: 383802942
+      City_Builder_16x16_6: 644022464
+      City_Builder_16x16_331: -689500620
+      City_Builder_16x16_8: 1258256929
+      City_Builder_16x16_405: -1591813381
+      City_Builder_16x16_126: -2134446778
+      City_Builder_16x16_235: -1206053842
+      City_Builder_16x16_166: 251814875
+      City_Builder_16x16_225: 2135080939
+      City_Builder_16x16_312: 1287554421
+      City_Builder_16x16_293: 891437988
+      City_Builder_16x16_357: 138026605
+      City_Builder_16x16_96: 923669738
+      City_Builder_16x16_33: -486358239
+      City_Builder_16x16_55: 1521569484
+      City_Builder_16x16_199: 35923651
+      City_Builder_16x16_114: 2010111734
+      City_Builder_16x16_211: -1711772773
+      City_Builder_16x16_91: 607165852
+      City_Builder_16x16_144: 1804911195
+      City_Builder_16x16_167: -107572252
+      City_Builder_16x16_255: -2093071662
+      City_Builder_16x16_261: -613585969
+      City_Builder_16x16_209: -144485645
+      City_Builder_16x16_154: 1175766056
+      City_Builder_16x16_304: 583456488
+      City_Builder_16x16_104: 1513297771
+      City_Builder_16x16_379: -1832235037
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

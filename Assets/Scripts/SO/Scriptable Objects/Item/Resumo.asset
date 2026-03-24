@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f622b586e2395084d8fc703f27b50c60, type: 3}
+  m_Name: Resumo
+  m_EditorClassIdentifier: 
+  Id: item_resumo
+  Name: Resumo
+  Description: "Aqui voc\xEA fala um pouco sobre voc\xEA e suas experi\xEAncias de
+    forma resumida. Em 1 ou 2 par\xE1grafos.<br><br>  Fale sobre voc\xEA, suas ambi\xE7\xF5es
+    e o que voc\xEA traz de diferencial!"
+  Sprite: {fileID: 1267221033, guid: a0c95ca8075b491438931f1d9c0035fe, type: 3}

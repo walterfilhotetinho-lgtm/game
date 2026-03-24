@@ -1,0 +1,28 @@
+{
+    "curriculo": {
+        "cpf": "60786359307",
+        "nome": "Leonardo Lindoso Teste",
+        "nascimento": "1999-04-28",
+        "genero": 0,
+        "escolaridade": 5,
+        "curso1_nome": "Curso Teste 1",
+        "curso2_nome": "Curso Teste 2",
+        "curso3_nome": "",
+        "curso4_nome": "",
+        "habilidade": "",
+        "certificacoes": "Teste Certificações",
+        "disponibilidade": 0,
+        "historicotrabalho": 2,
+        "programaestagio": 2,
+        "atividadevoluntaria": 1,
+        "statusempregabilidade": 2,
+        "areainteresse": 1,
+        "empresas_parceiras": "",
+        "vulnerabilidadesocial": 1,
+        "rendafamiliar": 1,
+        "acessorecursosbasicos": 2,
+        "acessointernet": 1,
+        "acessibilidadenecessaria": 0
+    },
+    "token": "5dc3fed83c1a5256167f185ab5cdd0549aaff8c4d3df923c88dc0e8bb4655955"
+}

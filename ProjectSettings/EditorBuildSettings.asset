@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 2ff569798f2b57344b59f180c29eed7e
+  - enabled: 1
+    path: Assets/Scenes/SelecaoMapa.unity
+    guid: c0822aca2f3b5c54a9a3cd3fd8ca3266
+  - enabled: 1
+    path: Assets/Scenes/Senac.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/EndGame.unity
+    guid: d47c272fe626a5b41863dfa9a4764ca4
+  - enabled: 1
+    path: Assets/Scenes/Supermercado.unity
+    guid: 9815ca4d22ba472438699063f34d3820
+  - enabled: 1
+    path: Assets/Scenes/Quarto.unity
+    guid: e7b49bce28d16e44394b64bed315779a
+  - enabled: 0
+    path: Assets/Scenes/Drogaria.unity
+    guid: 0fe0ad893c524b24ea8cda5636bd670a
+  - enabled: 1
+    path: Assets/Scenes/Manazon.unity
+    guid: ed69e40a6706d3a4d89de2b648dd0d0f
+  - enabled: 1
+    path: Assets/Scenes/Pitfall.unity
+    guid: 5fa6e7b85e8c60d4bae51d22589b9bca
+  - enabled: 1
+    path: Assets/Scenes/ManazonDia2.unity
+    guid: cd2c7f1292b013e43885fff01e00d3ef
+  - enabled: 1
+    path: Assets/Scenes/QuartoDia2.unity
+    guid: ddfe859ac46778741996adc53b01d283
+  - enabled: 1
+    path: Assets/Scenes/QuartoDia3.unity
+    guid: d12f9ecdfb7fd3b45b9a7f136b11caf7
+  - enabled: 1
+    path: Assets/Scenes/QuartoDia4.unity
+    guid: cc4a7dde1a14bca43b497b22c1edbb5d
+  - enabled: 1
+    path: Assets/Scenes/QuartoDia5.unity
+    guid: 17f88f54ca45c9e4e8caae074737ef5b
+  - enabled: 1
+    path: Assets/Scenes/ManazonDia3.unity
+    guid: b043b46924344f64594692091888520b
+  - enabled: 1
+    path: Assets/Scenes/Fishing.unity
+    guid: aa63e6b378e678d47ae58b3196454c29
+  - enabled: 0
+    path: 
+    guid: 00000000000000000000000000000000
+  - enabled: 1
+    path: Assets/Scenes/ManazonDia4.unity
+    guid: aadaf9357ba72bd40be50a0ef87ed531
+  - enabled: 1
+    path: Assets/Scenes/ManazonDia5.unity
+    guid: 6cf0bc26a0fe7c843848c7ba06d0988e
+  - enabled: 1
+    path: Assets/Scenes/Raid.unity
+    guid: 6de4ecb76e40fb64bb4ccd26a55a69e3
+  m_configObjects: {}
